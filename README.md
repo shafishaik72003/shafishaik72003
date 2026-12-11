@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shafi-shaik-42-6243287/">
+  <a href="https://www.linkedin.com/in/shafi-shaik-426243287/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://leetcode.com/u/Shaik_shafi_7/">
