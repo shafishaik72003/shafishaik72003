@@ -24,9 +24,6 @@
   <a href="https://leetcode.com/u/Shaik_shafi_7/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
-  <a href="YOUR_HACKERRANK_URL">
-    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
-  </a>
 </p>
 
 ---
