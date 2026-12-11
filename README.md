@@ -17,19 +17,6 @@
   </a>
 </p>
 
----
-
-## 👨‍💻 About Me
-
-- 🎓 B.Tech Graduate in Computer Science and Engineering (AI & ML).
-- 🐍 Aspiring Python Full Stack Developer.
-- 🌱 Currently learning Django, Django REST Framework and JavaScript.
-- 💻 Interested in building real-world web applications and REST APIs.
-- 🗄️ Learning database management using MySQL.
-- 🚀 Passionate about problem-solving and continuous learning.
-- 🎯 Looking for opportunities to start my career as a Python Developer.
-
-
 <p align="center">
   <a href="https://www.linkedin.com/in/shafi-shaik-42-6243287/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -42,6 +29,17 @@
   </a>
 </p>
 
+---
+
+## 👨‍💻 About Me
+
+- 🎓 B.Tech Graduate in Computer Science and Engineering (AI & ML).
+- 🐍 Aspiring Python Full Stack Developer.
+- 🌱 Currently learning Django, Django REST Framework and JavaScript.
+- 💻 Interested in building real-world web applications and REST APIs.
+- 🗄️ Learning database management using MySQL.
+- 🚀 Passionate about problem-solving and continuous learning.
+- 🎯 Looking for opportunities to start my career as a Python Developer.
 ---
 
 ## 🛠️ Technical Skills
